@@ -1,0 +1,145 @@
+body{
+  display: flex;
+  background-color:lightcyan;
+  height:100vh;
+  justify-content: center;
+  align-items: center;
+}
+.a{
+  position: relative;
+  width:300px;
+  height:300px;
+  justify-content: center;
+  align-items: center;
+  animation-name:allcircle;
+  animation-duration:10s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes allcircle{
+  from{transform: rotate(0deg);}
+  to{transform:rotate(-360deg);}
+}
+.b{
+  position: absolute;
+  width:100px;
+  height: 100px;
+  border-radius:50%;
+  background-color:greenyellow;
+  top:0px;
+  left: 120px;
+  animation-name:circle1;
+  animation-duration:10s;
+  animation-iteration-count: infinite;
+}
+@keyframes circle1{
+  0%{background:hsl(328, 90%, 81%);}
+  20%{background:#0cf727;}
+  25%{background:#044410;}
+  50%{background:hsl(93, 77%, 47%);}
+  75%{background:red;}
+  100%{background:orange;}
+}
+.c{
+  position: absolute;
+  width:100px;
+  height: 100px;
+  border-radius:50%;
+  background-color:red;
+  top:60px;
+  left: 230px;
+  animation-name:circle2;
+  animation-duration:10s;
+  animation-iteration-count:infinite;
+}
+@keyframes circle2{
+  0%{background:#145bdf;}
+  20%{background:hwb(0 86% 6%);}
+  25%{background:purple;}
+  50%{background:hwb(23 15% 37%);}
+  75%{background:#16bc7f;}
+  100%{background:hsl(271, 81%, 30%);}
+}
+.d{
+  position: absolute;
+  width:100px;
+  height: 100px;
+  border-radius:50%;
+  background-color:blue;
+  top:180px;
+  left: 230px;
+  animation-name:circle3;
+  animation-duration:10s;
+  animation-iteration-count: infinite;
+ 
+}
+@keyframes circle3{
+  0%{background:hsl(199, 93%, 24%);}
+  20%{background:hwb(156 2% 72%);}
+  25%{background:#77e0e9;}
+  50%{background:#42050a;}
+  75%{background:hsl(188, 71%, 52%);}
+  100%{background:#f5420c;}
+}
+.e{
+  position: absolute;
+  width:100px;
+  height: 100px;
+  border-radius:50%;
+  background-color:skyblue;
+  top:240px;
+  left: 120px;
+  animation-name:circle4;
+  animation-duration:10s;
+  animation-iteration-count: infinite;
+}
+@keyframes circle4{
+  0%{background:hsl(196, 49%, 54%);}
+  20%{background:hsl(48, 88%, 43%);}
+  25%{background:hsl(300, 88%, 14%);}
+  50%{background:hsl(240, 63%, 44%);}
+  75%{background:#0c4d5c;}
+  100%{background:#a8265a;}
+}
+
+.f{
+  position: absolute;
+  width:100px;
+  height: 100px;
+  border-radius:50%;
+  background-color:orangered;
+  top:180px;
+  left: 10px;
+  animation-name:circle5;
+  animation-duration:10s;
+  animation-iteration-count: infinite;
+}
+@keyframes circle5{
+  0%{background:lch(33.41% 41.93 82.32);}
+  20%{background:hsl(125, 58%, 92%);}
+  25%{background:hsl(107, 59%, 18%);}
+  50%{background:#afafeb;}
+  75%{background:#f970eb;}
+  100%{background:#36e04a;}
+}
+.g{
+  position: absolute;
+  width:100px;
+  height: 100px;
+  border-radius:50%;
+  background-color:brown;
+  top:60px;
+  left: 10px;
+  animation-name:circle6;
+  animation-duration:10s;
+  animation-iteration-count: infinite;
+  
+}
+@keyframes circle6{
+  0%{background:hsl(304, 92%, 47%);}
+  20%{background:hsl(120, 1%, 40%);}
+  25%{background:hsl(300, 72%, 89%);}
+  50%{background:#b5f962;}
+  75%{background:#fd8aacee;}
+  100%{background:hsl(137, 70%, 46%);}
+}
